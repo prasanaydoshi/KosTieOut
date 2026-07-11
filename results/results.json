@@ -1,0 +1,440 @@
+{
+  "agent_name": "claude-agent",
+  "model": "claude-sonnet-4-5",
+  "dataset_seed": 7,
+  "n_invoices": 12,
+  "generated_at": "2026-07-06T20:57:08+00:00",
+  "overall": {
+    "error_type": "overall",
+    "tp": 14,
+    "fp": 3,
+    "fn": 9,
+    "precision": 0.8235,
+    "recall": 0.6087,
+    "f1": 0.7
+  },
+  "by_class": [
+    {
+      "error_type": "overbilling",
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.6667,
+      "f1": 0.8
+    },
+    {
+      "error_type": "math_error",
+      "tp": 0,
+      "fp": 2,
+      "fn": 5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    {
+      "error_type": "missing_backup",
+      "tp": 2,
+      "fp": 1,
+      "fn": 1,
+      "precision": 0.6667,
+      "recall": 0.6667,
+      "f1": 0.6667
+    },
+    {
+      "error_type": "retainage_error",
+      "tp": 4,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1": 0.8889
+    },
+    {
+      "error_type": "duplicate_billing",
+      "tp": 3,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1": 0.8571
+    },
+    {
+      "error_type": "unapproved_line",
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  ],
+  "dollars_at_risk": 5793366.77,
+  "dollars_caught": 4732640.83,
+  "dollar_recall": 0.8169,
+  "invoices": [
+    {
+      "payapp_id": "PA-C-2026001-09",
+      "application_no": 9,
+      "period_ending": "2026-04-28",
+      "total_this_period": 4845742.36,
+      "n_seeded": 1,
+      "n_caught": 1,
+      "n_false_positives": 1,
+      "dollars_at_risk": 640523.45,
+      "dollars_caught": 640523.45,
+      "details": [
+        {
+          "line_no": "001",
+          "error_type": "duplicate_billing",
+          "status": "tp",
+          "dollar_impact": 640523.45,
+          "agent_explanation": "Line 001 previous billed shows $1,959,104.12 but contract certified-to-date is $2,599,627.57. This represents $640,523.45 of already-certified work being re-billed or not properly carried forward from prior applications.",
+          "truth_explanation": "Line 001 reports previous billed $1,959,104.12 but $2,599,627.57 was already certified — $640,523.45 of certified work re-billed this period."
+        },
+        {
+          "line_no": "006",
+          "error_type": "missing_backup",
+          "status": "fp",
+          "dollar_impact": 257147.69,
+          "agent_explanation": "Line 006 this-period draw of $257,147.69 exceeds the $50,000 backup threshold, but the pay application indicates backup is attached when this amount requires lien waiver verification.",
+          "truth_explanation": ""
+        }
+      ]
+    },
+    {
+      "payapp_id": "PA-C-2026002-10",
+      "application_no": 10,
+      "period_ending": "2026-03-28",
+      "total_this_period": 5840738.11,
+      "n_seeded": 3,
+      "n_caught": 3,
+      "n_false_positives": 0,
+      "dollars_at_risk": 1759753.14,
+      "dollars_caught": 1759753.14,
+      "details": [
+        {
+          "line_no": "001",
+          "error_type": "missing_backup",
+          "status": "tp",
+          "dollar_impact": 1585641.27,
+          "agent_explanation": "This period draw of $1,585,641.27 exceeds the $50,000 backup threshold, but backup is marked 'NOT PROVIDED'. Contract requires lien waiver + vendor backup for draws over $50,000.",
+          "truth_explanation": "Line 001 draws $1,585,641.27 this period (above the $50,000 threshold) with no lien waiver or vendor backup attached."
+        },
+        {
+          "line_no": "006",
+          "error_type": "retainage_error",
+          "status": "tp",
+          "dollar_impact": 74834.47,
+          "agent_explanation": "Retainage shown as $0.00 but should be $74,834.47 (10% of total completed $748,344.71). Contract requires 10% retainage held on all work completed.",
+          "truth_explanation": "Line 006 holds retainage at 0.0% instead of the contract's 10.0% — $74,834.47 under-held."
+        },
+        {
+          "line_no": "009",
+          "error_type": "unapproved_line",
+          "status": "tp",
+          "dollar_impact": 99277.4,
+          "agent_explanation": "Line 009 'General Conditions (CO pending)' does not appear in the contract's Schedule of Values. This line is billing $99,277.40 for work not yet approved in the contract.",
+          "truth_explanation": "Line 009 (General Conditions) bills $99,277.40 but does not appear in the contract Schedule of Values and no approved change order exists."
+        }
+      ]
+    },
+    {
+      "payapp_id": "PA-C-2026003-05",
+      "application_no": 5,
+      "period_ending": "2026-02-28",
+      "total_this_period": 5317620.16,
+      "n_seeded": 3,
+      "n_caught": 3,
+      "n_false_positives": 0,
+      "dollars_at_risk": 532275.12,
+      "dollars_caught": 532275.12,
+      "details": [
+        {
+          "line_no": "006",
+          "error_type": "retainage_error",
+          "status": "tp",
+          "dollar_impact": 41095.08,
+          "agent_explanation": "Retainage should be 10.0% of total completed $821,901.45 = $82,190.15, but only $41,095.07 is held. Under-held by $41,095.08.",
+          "truth_explanation": "Line 006 holds retainage at 5.0% instead of the contract's 10.0% — $41,095.08 under-held."
+        },
+        {
+          "line_no": "007",
+          "error_type": "overbilling",
+          "status": "tp",
+          "dollar_impact": 424954.94,
+          "agent_explanation": "Total completed $3,352,782.41 exceeds scheduled value $2,927,827.47 by $424,954.94 (114.5% complete).",
+          "truth_explanation": "Line 007 (Sitework & Utilities) bills total completed $3,352,782.41 against a scheduled value of $2,927,827.47 — $424,954.94 over contract."
+        },
+        {
+          "line_no": "008",
+          "error_type": "unapproved_line",
+          "status": "tp",
+          "dollar_impact": 66225.1,
+          "agent_explanation": "Line 008 'Plumbing & Piping (CO pending)' does not appear in the contract Schedule of Values and is billed at $66,225.10.",
+          "truth_explanation": "Line 008 (Plumbing & Piping) bills $66,225.10 but does not appear in the contract Schedule of Values and no approved change order exists."
+        }
+      ]
+    },
+    {
+      "payapp_id": "PA-C-2026004-10",
+      "application_no": 10,
+      "period_ending": "2026-01-28",
+      "total_this_period": 8328474.55,
+      "n_seeded": 3,
+      "n_caught": 2,
+      "n_false_positives": 1,
+      "dollars_at_risk": 1216473.14,
+      "dollars_caught": 988725.13,
+      "details": [
+        {
+          "line_no": "002",
+          "error_type": "math_error",
+          "status": "fn",
+          "dollar_impact": 227748.01,
+          "agent_explanation": "",
+          "truth_explanation": "Line 002: total completed $2,456,928.55 ≠ previous $1,306,344.63 + this period $922,835.91 (off by $227,748.01)."
+        },
+        {
+          "line_no": "003",
+          "error_type": "overbilling",
+          "status": "tp",
+          "dollar_impact": 758789.59,
+          "agent_explanation": "Concrete & Foundations: total completed $5,940,449.12 exceeds scheduled value $5,181,659.53 by $758,789.59 (114.6% complete).",
+          "truth_explanation": "Line 003 (Concrete & Foundations) bills total completed $5,940,449.12 against a scheduled value of $5,181,659.53 — $758,789.59 over contract."
+        },
+        {
+          "line_no": "005",
+          "error_type": "math_error",
+          "status": "fp",
+          "dollar_impact": 229935.54,
+          "agent_explanation": "Generators & Fuel Systems: previous billed $1,087,577.32 + this period $477,328.36 = $1,564,905.68, which matches total completed. However, previous billed is $229,935.54 less than contract's certified-to-date $1,317,512.86, indicating internal inconsistency in the pay app's prior period carry-forward.",
+          "truth_explanation": ""
+        },
+        {
+          "line_no": "005",
+          "error_type": "duplicate_billing",
+          "status": "tp",
+          "dollar_impact": 229935.54,
+          "agent_explanation": "Generators & Fuel Systems: pay app shows previous billed $1,087,577.32 but contract certified-to-date is $1,317,512.86. Already-certified work of $229,935.54 is being re-billed this period.",
+          "truth_explanation": "Line 005 reports previous billed $1,087,577.32 but $1,317,512.86 was already certified — $229,935.54 of certified work re-billed this period."
+        }
+      ]
+    },
+    {
+      "payapp_id": "PA-C-2026005-14",
+      "application_no": 14,
+      "period_ending": "2026-02-28",
+      "total_this_period": 3696918.12,
+      "n_seeded": 1,
+      "n_caught": 1,
+      "n_false_positives": 0,
+      "dollars_at_risk": 238433.95,
+      "dollars_caught": 238433.95,
+      "details": [
+        {
+          "line_no": "006",
+          "error_type": "retainage_error",
+          "status": "tp",
+          "dollar_impact": 238433.95,
+          "agent_explanation": "Line 006 shows $0.00 retainage held, but contract requires 10% on total completed of $2,384,339.52, which should be $238,433.95. Under-held by $238,433.95.",
+          "truth_explanation": "Line 006 holds retainage at 0.0% instead of the contract's 10.0% — $238,433.95 under-held."
+        }
+      ]
+    },
+    {
+      "payapp_id": "PA-C-2026006-03",
+      "application_no": 3,
+      "period_ending": "2026-04-28",
+      "total_this_period": 4122339.38,
+      "n_seeded": 3,
+      "n_caught": 0,
+      "n_false_positives": 0,
+      "dollars_at_risk": 415681.44,
+      "dollars_caught": 0.0,
+      "details": [
+        {
+          "line_no": "003",
+          "error_type": "retainage_error",
+          "status": "fn",
+          "dollar_impact": 99130.39,
+          "agent_explanation": "",
+          "truth_explanation": "Line 003 holds retainage at 5.0% instead of the contract's 10.0% — $99,130.39 under-held."
+        },
+        {
+          "line_no": "005",
+          "error_type": "math_error",
+          "status": "fn",
+          "dollar_impact": 104867.23,
+          "agent_explanation": "",
+          "truth_explanation": "Line 005: total completed $4,467,894.86 ≠ previous $3,473,691.28 + this period $889,336.35 (off by $104,867.23)."
+        },
+        {
+          "line_no": "009",
+          "error_type": "duplicate_billing",
+          "status": "fn",
+          "dollar_impact": 211683.82,
+          "agent_explanation": "",
+          "truth_explanation": "Line 009 reports previous billed $508,305.33 but $719,989.15 was already certified — $211,683.82 of certified work re-billed this period."
+        }
+      ]
+    },
+    {
+      "payapp_id": "PA-C-2026007-06",
+      "application_no": 6,
+      "period_ending": "2026-02-28",
+      "total_this_period": 5454579.99,
+      "n_seeded": 2,
+      "n_caught": 1,
+      "n_false_positives": 1,
+      "dollars_at_risk": 67184.21,
+      "dollars_caught": 47389.15,
+      "details": [
+        {
+          "line_no": "002",
+          "error_type": "math_error",
+          "status": "fn",
+          "dollar_impact": 19795.06,
+          "agent_explanation": "",
+          "truth_explanation": "Line 002: total completed $601,022.65 ≠ previous $374,943.40 + this period $206,284.19 (off by $19,795.06)."
+        },
+        {
+          "line_no": "004",
+          "error_type": "math_error",
+          "status": "fp",
+          "dollar_impact": 47389.15,
+          "agent_explanation": "Line 004 arithmetic does not tie out: previous billed ($177,705.88) + this period ($246,893.08) = $424,598.96, which matches total completed. However, the previous billed amount contradicts the contract's certified-to-date of $225,095.03, creating a $47,389.15 discrepancy in the billing chain.",
+          "truth_explanation": ""
+        },
+        {
+          "line_no": "004",
+          "error_type": "duplicate_billing",
+          "status": "tp",
+          "dollar_impact": 47389.15,
+          "agent_explanation": "Line 004 Commissioning shows previous billed of $177,705.88, but contract certified-to-date is $225,095.03. This means $47,389.15 of already-certified work is being re-billed in this application.",
+          "truth_explanation": "Line 004 reports previous billed $177,705.88 but $225,095.03 was already certified — $47,389.15 of certified work re-billed this period."
+        }
+      ]
+    },
+    {
+      "payapp_id": "PA-C-2026008-09",
+      "application_no": 9,
+      "period_ending": "2026-02-28",
+      "total_this_period": 6276336.67,
+      "n_seeded": 0,
+      "n_caught": 0,
+      "n_false_positives": 0,
+      "dollars_at_risk": 0.0,
+      "dollars_caught": 0.0,
+      "details": []
+    },
+    {
+      "payapp_id": "PA-C-2026009-12",
+      "application_no": 12,
+      "period_ending": "2026-03-28",
+      "total_this_period": 1573124.74,
+      "n_seeded": 1,
+      "n_caught": 0,
+      "n_false_positives": 0,
+      "dollars_at_risk": 163088.81,
+      "dollars_caught": 0.0,
+      "details": [
+        {
+          "line_no": "008",
+          "error_type": "missing_backup",
+          "status": "fn",
+          "dollar_impact": 163088.81,
+          "agent_explanation": "",
+          "truth_explanation": "Line 008 draws $163,088.81 this period (above the $50,000 threshold) with no lien waiver or vendor backup attached."
+        }
+      ]
+    },
+    {
+      "payapp_id": "PA-C-2026010-13",
+      "application_no": 13,
+      "period_ending": "2026-02-28",
+      "total_this_period": 4386016.83,
+      "n_seeded": 2,
+      "n_caught": 0,
+      "n_false_positives": 0,
+      "dollars_at_risk": 106370.85,
+      "dollars_caught": 0.0,
+      "details": [
+        {
+          "line_no": "001",
+          "error_type": "math_error",
+          "status": "fn",
+          "dollar_impact": 14487.43,
+          "agent_explanation": "",
+          "truth_explanation": "Line 001: total completed $1,257,795.48 ≠ previous $1,180,967.24 + this period $62,340.81 (off by $14,487.43)."
+        },
+        {
+          "line_no": "004",
+          "error_type": "overbilling",
+          "status": "fn",
+          "dollar_impact": 91883.42,
+          "agent_explanation": "",
+          "truth_explanation": "Line 004 (Fire Protection) bills total completed $1,709,958.75 against a scheduled value of $1,618,075.33 — $91,883.42 over contract."
+        }
+      ]
+    },
+    {
+      "payapp_id": "PA-C-2026011-09",
+      "application_no": 9,
+      "period_ending": "2026-05-28",
+      "total_this_period": 5815071.45,
+      "n_seeded": 3,
+      "n_caught": 3,
+      "n_false_positives": 0,
+      "dollars_at_risk": 525540.89,
+      "dollars_caught": 525540.89,
+      "details": [
+        {
+          "line_no": "002",
+          "error_type": "retainage_error",
+          "status": "tp",
+          "dollar_impact": 354655.37,
+          "agent_explanation": "Retainage held is $118,218.45 but should be 10% of total completed $4,728,738.15 = $472,873.82. Under-held by $354,655.37.",
+          "truth_explanation": "Line 002 holds retainage at 2.5% instead of the contract's 10.0% — $354,655.37 under-held."
+        },
+        {
+          "line_no": "003",
+          "error_type": "missing_backup",
+          "status": "tp",
+          "dollar_impact": 128472.07,
+          "agent_explanation": "This period draw of $128,472.07 exceeds the $50,000 backup threshold but backup is marked NOT PROVIDED.",
+          "truth_explanation": "Line 003 draws $128,472.07 this period (above the $50,000 threshold) with no lien waiver or vendor backup attached."
+        },
+        {
+          "line_no": "008",
+          "error_type": "unapproved_line",
+          "status": "tp",
+          "dollar_impact": 42413.45,
+          "agent_explanation": "Line 008 Security & Access Control does not appear in the contract's Schedule of Values. Change order is noted as pending but not yet approved, so this line should not be billed.",
+          "truth_explanation": "Line 008 (Security & Access Control) bills $42,413.45 but does not appear in the contract Schedule of Values and no approved change order exists."
+        }
+      ]
+    },
+    {
+      "payapp_id": "PA-C-2026012-04",
+      "application_no": 4,
+      "period_ending": "2026-06-28",
+      "total_this_period": 2197521.57,
+      "n_seeded": 1,
+      "n_caught": 0,
+      "n_false_positives": 0,
+      "dollars_at_risk": 128041.77,
+      "dollars_caught": 0.0,
+      "details": [
+        {
+          "line_no": "006",
+          "error_type": "math_error",
+          "status": "fn",
+          "dollar_impact": 128041.77,
+          "agent_explanation": "",
+          "truth_explanation": "Line 006: total completed $6,779,137.03 ≠ previous $5,960,404.64 + this period $690,690.62 (off by $128,041.77)."
+        }
+      ]
+    }
+  ]
+}

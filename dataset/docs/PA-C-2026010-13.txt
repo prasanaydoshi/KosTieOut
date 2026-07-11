@@ -1,0 +1,16 @@
+APPLICATION AND CERTIFICATE FOR PAYMENT — PA-C-2026010-13
+Contract:        C-2026010
+Application No.: 13
+Period Ending:   2026-02-28
+
+CONTINUATION SHEET:
+  001  General Conditions               sched $1,769,712.77  prev $1,180,967.24  this period $   62,340.81  total $1,257,795.48   71.1%  balance $  511,917.29  retainage $ 125,779.55  backup: attached
+  002  Commissioning                    sched $  706,281.35  prev $  430,450.28  this period $  122,958.66  total $  553,408.94   78.4%  balance $  152,872.41  retainage $  55,340.89  backup: attached
+  003  Plumbing & Piping                sched $1,591,484.14  prev $  712,190.40  this period $  389,309.74  total $1,101,500.14   69.2%  balance $  489,984.00  retainage $ 110,150.01  backup: attached
+  004  Fire Protection                  sched $1,618,075.33  prev $  641,636.51  this period $1,068,322.24  total $1,709,958.75  105.7%  balance $  -91,883.42  retainage $ 170,995.88  backup: attached
+  005  Structural Steel                 sched $5,286,772.74  prev $2,875,321.68  this period $  134,322.77  total $3,009,644.45   56.9%  balance $2,277,128.29  retainage $ 300,964.45  backup: attached
+  006  Electrical — Switchgear          sched $13,824,405.40  prev $5,133,724.92  this period $2,608,762.61  total $7,742,487.53   56.0%  balance $6,081,917.87  retainage $ 774,248.75  backup: attached
+
+Total billed this period: $4,386,016.83
+Total retainage held:     $1,537,479.53
+Current payment due:      $3,945,966.40

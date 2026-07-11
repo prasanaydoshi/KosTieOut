@@ -1,0 +1,18 @@
+GMP CONTRACT SUMMARY — C-2026008
+Project:    Microgrid & Backup Power Program
+Owner:      Northstar Infrastructure Partners
+Contractor: Meridian Build Group
+GMP Sum:    $39,085,149.66
+Retainage:  10.0% held on all work completed
+Backup:     draws over $50,000 in a period require lien waiver + vendor backup
+
+SCHEDULE OF VALUES (with certified-to-date through prior application):
+  001  Sitework & Utilities             scheduled $ 3,012,431.35   certified to date $   809,221.30
+  002  Structural Steel                 scheduled $ 5,072,547.06   certified to date $ 2,908,299.44
+  003  Electrical — Switchgear          scheduled $ 4,941,254.45   certified to date $ 3,174,590.15
+  004  Commissioning                    scheduled $   762,795.17   certified to date $   407,268.92
+  005  Concrete & Foundations           scheduled $ 4,342,273.02   certified to date $ 2,401,979.46
+  006  Generators & Fuel Systems        scheduled $ 9,958,508.29   certified to date $ 4,002,373.04
+  007  UPS & Battery Systems            scheduled $ 4,817,020.61   certified to date $ 1,822,314.53
+  008  Mechanical — Cooling Plant       scheduled $ 4,737,552.21   certified to date $ 1,814,370.01
+  009  Plumbing & Piping                scheduled $ 1,440,767.50   certified to date $   618,572.47

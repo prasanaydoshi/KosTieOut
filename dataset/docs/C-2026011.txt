@@ -1,0 +1,16 @@
+GMP CONTRACT SUMMARY — C-2026011
+Project:    Cooling Plant Retrofit — DC-West
+Owner:      Northstar Infrastructure Partners
+Contractor: Meridian Build Group
+GMP Sum:    $37,854,711.95
+Retainage:  10.0% held on all work completed
+Backup:     draws over $50,000 in a period require lien waiver + vendor backup
+
+SCHEDULE OF VALUES (with certified-to-date through prior application):
+  001  Electrical — Switchgear          scheduled $ 7,235,338.94   certified to date $ 1,571,684.65
+  002  Mechanical — Cooling Plant       scheduled $11,059,108.57   certified to date $ 3,416,522.80
+  003  General Conditions               scheduled $ 1,419,549.47   certified to date $   521,920.63
+  004  Commissioning                    scheduled $   683,890.56   certified to date $   232,156.52
+  005  Generators & Fuel Systems        scheduled $ 7,592,125.10   certified to date $ 2,460,529.53
+  006  Concrete & Foundations           scheduled $ 7,657,428.46   certified to date $ 1,879,330.87
+  007  Plumbing & Piping                scheduled $ 2,207,270.85   certified to date $   600,228.84

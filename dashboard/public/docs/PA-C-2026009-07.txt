@@ -1,0 +1,19 @@
+APPLICATION AND CERTIFICATE FOR PAYMENT — PA-C-2026009-07
+Contract:        C-2026009
+Application No.: 7
+Period Ending:   2026-06-28
+
+CONTINUATION SHEET:
+  001  Fire Protection                  sched $1,560,625.15  prev $  633,389.99  this period $  176,599.77  total $  809,989.76   51.9%  balance $  750,635.39  retainage $  80,998.98  backup: attached
+  002  Concrete & Foundations           sched $7,019,442.78  prev $3,983,735.72  this period $  770,347.92  total $4,754,083.64   67.7%  balance $2,265,359.14  retainage $ 475,408.36  backup: attached
+  003  Structural Steel                 sched $3,864,919.83  prev $1,080,627.42  this period $  896,005.48  total $1,976,632.90   51.1%  balance $1,888,286.93  retainage $ 197,663.29  backup: attached
+  004  Security & Access Control        sched $1,201,278.19  prev $  470,025.15  this period $  283,334.57  total $  753,359.72   62.7%  balance $  447,918.47  retainage $  75,335.97  backup: attached
+  005  Plumbing & Piping                sched $  961,959.37  prev $  418,784.21  this period $   99,107.71  total $  517,891.92   53.8%  balance $  444,067.45  retainage $  51,789.19  backup: attached
+  006  Commissioning                    sched $  799,572.83  prev $  527,099.16  this period $   16,631.85  total $  543,731.01   68.0%  balance $  255,841.82  retainage $  54,373.10  backup: attached
+  007  General Conditions               sched $1,619,590.11  prev $  988,384.33  this period $  774,067.19  total $1,762,451.52  108.8%  balance $ -142,861.41  retainage $ 176,245.15  backup: attached
+  008  Sitework & Utilities             sched $5,485,292.14  prev $1,708,458.82  this period $  583,468.17  total $2,291,926.99   41.8%  balance $3,193,365.15  retainage $ 229,192.70  backup: attached
+  009  Mechanical — Cooling Plant       sched $9,280,265.46  prev $3,704,988.12  this period $1,573,543.38  total $5,278,531.50   56.9%  balance $4,001,733.96  retainage $ 527,853.15  backup: attached
+
+Total billed this period: $5,173,106.04
+Total retainage held:     $1,868,859.89
+Current payment due:      $4,655,795.43

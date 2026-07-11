@@ -1,0 +1,18 @@
+APPLICATION AND CERTIFICATE FOR PAYMENT — PA-C-2026011-09
+Contract:        C-2026011
+Application No.: 9
+Period Ending:   2026-05-28
+
+CONTINUATION SHEET:
+  001  Electrical — Switchgear          sched $7,235,338.94  prev $1,571,684.65  this period $  334,142.34  total $1,905,826.99   26.3%  balance $5,329,511.95  retainage $ 190,582.70  backup: attached
+  002  Mechanical — Cooling Plant       sched $11,059,108.57  prev $3,416,522.80  this period $1,312,215.35  total $4,728,738.15   42.8%  balance $6,330,370.42  retainage $ 118,218.45  backup: attached
+  003  General Conditions               sched $1,419,549.47  prev $  521,920.63  this period $  128,472.07  total $  650,392.70   45.8%  balance $  769,156.77  retainage $  65,039.27  backup: NOT PROVIDED
+  004  Commissioning                    sched $  683,890.56  prev $  232,156.52  this period $  128,397.86  total $  360,554.38   52.7%  balance $  323,336.18  retainage $  36,055.44  backup: attached
+  005  Generators & Fuel Systems        sched $7,592,125.10  prev $2,460,529.53  this period $1,342,814.48  total $3,803,344.01   50.1%  balance $3,788,781.09  retainage $ 380,334.40  backup: attached
+  006  Concrete & Foundations           sched $7,657,428.46  prev $1,879,330.87  this period $2,023,583.68  total $3,902,914.55   51.0%  balance $3,754,513.91  retainage $ 390,291.46  backup: attached
+  007  Plumbing & Piping                sched $2,207,270.85  prev $  600,228.84  this period $  503,032.22  total $1,103,261.06   50.0%  balance $1,104,009.79  retainage $ 110,326.11  backup: attached
+  008  Security & Access Control (CO pending) sched $   42,413.45  prev $        0.00  this period $   42,413.45  total $   42,413.45  100.0%  balance $        0.00  retainage $   4,241.35  backup: attached
+
+Total billed this period: $5,815,071.45
+Total retainage held:     $1,295,089.18
+Current payment due:      $5,588,219.64

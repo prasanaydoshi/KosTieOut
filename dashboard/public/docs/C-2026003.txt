@@ -1,0 +1,16 @@
+GMP CONTRACT SUMMARY — C-2026003
+Project:    Launch Complex Utilities Upgrade
+Owner:      Northstar Infrastructure Partners
+Contractor: Bluepeak Mechanical
+GMP Sum:    $32,199,014.38
+Retainage:  10.0% held on all work completed
+Backup:     draws over $50,000 in a period require lien waiver + vendor backup
+
+SCHEDULE OF VALUES (with certified-to-date through prior application):
+  001  Commissioning                    scheduled $ 1,049,187.40   certified to date $   498,070.19
+  002  Structural Steel                 scheduled $ 7,358,611.05   certified to date $ 4,486,103.04
+  003  UPS & Battery Systems            scheduled $ 7,251,914.58   certified to date $ 2,459,925.80
+  004  Fire Protection                  scheduled $ 1,156,826.17   certified to date $   438,883.17
+  005  Mechanical — Cooling Plant       scheduled $11,073,542.62   certified to date $ 7,517,447.18
+  006  General Conditions               scheduled $ 1,381,105.09   certified to date $   397,908.62
+  007  Sitework & Utilities             scheduled $ 2,927,827.47   certified to date $   927,149.39

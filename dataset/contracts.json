@@ -1,0 +1,662 @@
+[
+  {
+    "contract_id": "C-2026001",
+    "project_name": "Substation Expansion Phase III",
+    "contractor": "Cascade Heavy Civil",
+    "owner": "Northstar Infrastructure Partners",
+    "gmp_sum": 29553692.45,
+    "retainage_pct": 10.0,
+    "backup_threshold": 50000.0,
+    "sov": [
+      {
+        "line_no": "001",
+        "description": "Concrete & Foundations",
+        "scheduled_value": 8458224.38,
+        "prior_certified": 2599627.57
+      },
+      {
+        "line_no": "002",
+        "description": "UPS & Battery Systems",
+        "scheduled_value": 2972709.79,
+        "prior_certified": 1216094.18
+      },
+      {
+        "line_no": "003",
+        "description": "General Conditions",
+        "scheduled_value": 1488795.6,
+        "prior_certified": 707957.48
+      },
+      {
+        "line_no": "004",
+        "description": "Sitework & Utilities",
+        "scheduled_value": 2236442.02,
+        "prior_certified": 1079590.61
+      },
+      {
+        "line_no": "005",
+        "description": "Plumbing & Piping",
+        "scheduled_value": 2415919.52,
+        "prior_certified": 1244954.63
+      },
+      {
+        "line_no": "006",
+        "description": "Commissioning",
+        "scheduled_value": 1182996.9,
+        "prior_certified": 273190.69
+      },
+      {
+        "line_no": "007",
+        "description": "Electrical \u2014 Switchgear",
+        "scheduled_value": 9855414.23,
+        "prior_certified": 2215444.46
+      },
+      {
+        "line_no": "008",
+        "description": "Fire Protection",
+        "scheduled_value": 943190.01,
+        "prior_certified": 451158.39
+      }
+    ]
+  },
+  {
+    "contract_id": "C-2026002",
+    "project_name": "Gigafactory Fit-Out \u2014 Hall C",
+    "contractor": "Bluepeak Mechanical",
+    "owner": "Northstar Infrastructure Partners",
+    "gmp_sum": 33633845.59,
+    "retainage_pct": 10.0,
+    "backup_threshold": 50000.0,
+    "sov": [
+      {
+        "line_no": "001",
+        "description": "Electrical \u2014 Switchgear",
+        "scheduled_value": 8951163.6,
+        "prior_certified": 3327486.27
+      },
+      {
+        "line_no": "002",
+        "description": "Structural Steel",
+        "scheduled_value": 4968588.05,
+        "prior_certified": 2506550.86
+      },
+      {
+        "line_no": "003",
+        "description": "Concrete & Foundations",
+        "scheduled_value": 3439205.2,
+        "prior_certified": 1568162.07
+      },
+      {
+        "line_no": "004",
+        "description": "Security & Access Control",
+        "scheduled_value": 664962.1,
+        "prior_certified": 246719.49
+      },
+      {
+        "line_no": "005",
+        "description": "Sitework & Utilities",
+        "scheduled_value": 5733080.85,
+        "prior_certified": 2355431.55
+      },
+      {
+        "line_no": "006",
+        "description": "Commissioning",
+        "scheduled_value": 1562019.08,
+        "prior_certified": 373026.15
+      },
+      {
+        "line_no": "007",
+        "description": "Fire Protection",
+        "scheduled_value": 1313883.33,
+        "prior_certified": 781165.5
+      },
+      {
+        "line_no": "008",
+        "description": "UPS & Battery Systems",
+        "scheduled_value": 7000943.38,
+        "prior_certified": 2590777.38
+      }
+    ]
+  },
+  {
+    "contract_id": "C-2026003",
+    "project_name": "Launch Complex Utilities Upgrade",
+    "contractor": "Bluepeak Mechanical",
+    "owner": "Northstar Infrastructure Partners",
+    "gmp_sum": 32199014.38,
+    "retainage_pct": 10.0,
+    "backup_threshold": 50000.0,
+    "sov": [
+      {
+        "line_no": "001",
+        "description": "Commissioning",
+        "scheduled_value": 1049187.4,
+        "prior_certified": 498070.19
+      },
+      {
+        "line_no": "002",
+        "description": "Structural Steel",
+        "scheduled_value": 7358611.05,
+        "prior_certified": 4486103.04
+      },
+      {
+        "line_no": "003",
+        "description": "UPS & Battery Systems",
+        "scheduled_value": 7251914.58,
+        "prior_certified": 2459925.8
+      },
+      {
+        "line_no": "004",
+        "description": "Fire Protection",
+        "scheduled_value": 1156826.17,
+        "prior_certified": 438883.17
+      },
+      {
+        "line_no": "005",
+        "description": "Mechanical \u2014 Cooling Plant",
+        "scheduled_value": 11073542.62,
+        "prior_certified": 7517447.18
+      },
+      {
+        "line_no": "006",
+        "description": "General Conditions",
+        "scheduled_value": 1381105.09,
+        "prior_certified": 397908.62
+      },
+      {
+        "line_no": "007",
+        "description": "Sitework & Utilities",
+        "scheduled_value": 2927827.47,
+        "prior_certified": 927149.39
+      }
+    ]
+  },
+  {
+    "contract_id": "C-2026004",
+    "project_name": "Hyperscale Campus \u2014 Building 2",
+    "contractor": "Meridian Build Group",
+    "owner": "Northstar Infrastructure Partners",
+    "gmp_sum": 30192023.18,
+    "retainage_pct": 10.0,
+    "backup_threshold": 50000.0,
+    "sov": [
+      {
+        "line_no": "001",
+        "description": "Structural Steel",
+        "scheduled_value": 2789165.82,
+        "prior_certified": 558158.49
+      },
+      {
+        "line_no": "002",
+        "description": "Mechanical \u2014 Cooling Plant",
+        "scheduled_value": 5210119.46,
+        "prior_certified": 1306344.63
+      },
+      {
+        "line_no": "003",
+        "description": "Concrete & Foundations",
+        "scheduled_value": 5181659.53,
+        "prior_certified": 1102400.36
+      },
+      {
+        "line_no": "004",
+        "description": "Sitework & Utilities",
+        "scheduled_value": 5497329.51,
+        "prior_certified": 2787335.69
+      },
+      {
+        "line_no": "005",
+        "description": "Generators & Fuel Systems",
+        "scheduled_value": 4039853.4,
+        "prior_certified": 1317512.86
+      },
+      {
+        "line_no": "006",
+        "description": "Electrical \u2014 Switchgear",
+        "scheduled_value": 7473895.46,
+        "prior_certified": 2855638.83
+      }
+    ]
+  },
+  {
+    "contract_id": "C-2026005",
+    "project_name": "Gigafactory Fit-Out \u2014 Hall C",
+    "contractor": "Vector Power Systems",
+    "owner": "Northstar Infrastructure Partners",
+    "gmp_sum": 34357669.35,
+    "retainage_pct": 10.0,
+    "backup_threshold": 50000.0,
+    "sov": [
+      {
+        "line_no": "001",
+        "description": "Plumbing & Piping",
+        "scheduled_value": 1427463.99,
+        "prior_certified": 444684.78
+      },
+      {
+        "line_no": "002",
+        "description": "Generators & Fuel Systems",
+        "scheduled_value": 8680578.73,
+        "prior_certified": 6010979.81
+      },
+      {
+        "line_no": "003",
+        "description": "Concrete & Foundations",
+        "scheduled_value": 8115772.79,
+        "prior_certified": 4894129.88
+      },
+      {
+        "line_no": "004",
+        "description": "Security & Access Control",
+        "scheduled_value": 1318332.94,
+        "prior_certified": 751366.08
+      },
+      {
+        "line_no": "005",
+        "description": "Structural Steel",
+        "scheduled_value": 3747067.2,
+        "prior_certified": 1719226.98
+      },
+      {
+        "line_no": "006",
+        "description": "Electrical \u2014 Switchgear",
+        "scheduled_value": 7555625.43,
+        "prior_certified": 1620606.67
+      },
+      {
+        "line_no": "007",
+        "description": "UPS & Battery Systems",
+        "scheduled_value": 2653653.91,
+        "prior_certified": 901470.83
+      },
+      {
+        "line_no": "008",
+        "description": "Commissioning",
+        "scheduled_value": 859174.36,
+        "prior_certified": 469333.42
+      }
+    ]
+  },
+  {
+    "contract_id": "C-2026006",
+    "project_name": "Substation Expansion Phase III",
+    "contractor": "Ironline Constructors",
+    "owner": "Northstar Infrastructure Partners",
+    "gmp_sum": 36096490.53,
+    "retainage_pct": 10.0,
+    "backup_threshold": 50000.0,
+    "sov": [
+      {
+        "line_no": "001",
+        "description": "Security & Access Control",
+        "scheduled_value": 670003.66,
+        "prior_certified": 176558.82
+      },
+      {
+        "line_no": "002",
+        "description": "Generators & Fuel Systems",
+        "scheduled_value": 4058054.9,
+        "prior_certified": 2647580.72
+      },
+      {
+        "line_no": "003",
+        "description": "Sitework & Utilities",
+        "scheduled_value": 5226007.93,
+        "prior_certified": 1427155.63
+      },
+      {
+        "line_no": "004",
+        "description": "UPS & Battery Systems",
+        "scheduled_value": 7045807.63,
+        "prior_certified": 4862685.07
+      },
+      {
+        "line_no": "005",
+        "description": "Mechanical \u2014 Cooling Plant",
+        "scheduled_value": 9258146.34,
+        "prior_certified": 3473691.28
+      },
+      {
+        "line_no": "006",
+        "description": "Structural Steel",
+        "scheduled_value": 5517630.24,
+        "prior_certified": 1464886.28
+      },
+      {
+        "line_no": "007",
+        "description": "Commissioning",
+        "scheduled_value": 614242.94,
+        "prior_certified": 421029.81
+      },
+      {
+        "line_no": "008",
+        "description": "General Conditions",
+        "scheduled_value": 1979609.6,
+        "prior_certified": 917134.37
+      },
+      {
+        "line_no": "009",
+        "description": "Fire Protection",
+        "scheduled_value": 1726987.29,
+        "prior_certified": 719989.15
+      }
+    ]
+  },
+  {
+    "contract_id": "C-2026007",
+    "project_name": "Cooling Plant Retrofit \u2014 DC-West",
+    "contractor": "Bluepeak Mechanical",
+    "owner": "Northstar Infrastructure Partners",
+    "gmp_sum": 23201111.06,
+    "retainage_pct": 10.0,
+    "backup_threshold": 50000.0,
+    "sov": [
+      {
+        "line_no": "001",
+        "description": "Plumbing & Piping",
+        "scheduled_value": 2142384.16,
+        "prior_certified": 1374583.47
+      },
+      {
+        "line_no": "002",
+        "description": "General Conditions",
+        "scheduled_value": 1268187.08,
+        "prior_certified": 374943.4
+      },
+      {
+        "line_no": "003",
+        "description": "Generators & Fuel Systems",
+        "scheduled_value": 3295392.26,
+        "prior_certified": 820132.96
+      },
+      {
+        "line_no": "004",
+        "description": "Commissioning",
+        "scheduled_value": 1052175.93,
+        "prior_certified": 225095.03
+      },
+      {
+        "line_no": "005",
+        "description": "Mechanical \u2014 Cooling Plant",
+        "scheduled_value": 11152096.62,
+        "prior_certified": 2583767.03
+      },
+      {
+        "line_no": "006",
+        "description": "UPS & Battery Systems",
+        "scheduled_value": 4290875.01,
+        "prior_certified": 2946458.59
+      }
+    ]
+  },
+  {
+    "contract_id": "C-2026008",
+    "project_name": "Microgrid & Backup Power Program",
+    "contractor": "Meridian Build Group",
+    "owner": "Northstar Infrastructure Partners",
+    "gmp_sum": 39085149.66,
+    "retainage_pct": 10.0,
+    "backup_threshold": 50000.0,
+    "sov": [
+      {
+        "line_no": "001",
+        "description": "Sitework & Utilities",
+        "scheduled_value": 3012431.35,
+        "prior_certified": 809221.3
+      },
+      {
+        "line_no": "002",
+        "description": "Structural Steel",
+        "scheduled_value": 5072547.06,
+        "prior_certified": 2908299.44
+      },
+      {
+        "line_no": "003",
+        "description": "Electrical \u2014 Switchgear",
+        "scheduled_value": 4941254.45,
+        "prior_certified": 3174590.15
+      },
+      {
+        "line_no": "004",
+        "description": "Commissioning",
+        "scheduled_value": 762795.17,
+        "prior_certified": 407268.92
+      },
+      {
+        "line_no": "005",
+        "description": "Concrete & Foundations",
+        "scheduled_value": 4342273.02,
+        "prior_certified": 2401979.46
+      },
+      {
+        "line_no": "006",
+        "description": "Generators & Fuel Systems",
+        "scheduled_value": 9958508.29,
+        "prior_certified": 4002373.04
+      },
+      {
+        "line_no": "007",
+        "description": "UPS & Battery Systems",
+        "scheduled_value": 4817020.61,
+        "prior_certified": 1822314.53
+      },
+      {
+        "line_no": "008",
+        "description": "Mechanical \u2014 Cooling Plant",
+        "scheduled_value": 4737552.21,
+        "prior_certified": 1814370.01
+      },
+      {
+        "line_no": "009",
+        "description": "Plumbing & Piping",
+        "scheduled_value": 1440767.5,
+        "prior_certified": 618572.47
+      }
+    ]
+  },
+  {
+    "contract_id": "C-2026009",
+    "project_name": "Launch Complex Utilities Upgrade",
+    "contractor": "Cascade Heavy Civil",
+    "owner": "Northstar Infrastructure Partners",
+    "gmp_sum": 23066385.65,
+    "retainage_pct": 10.0,
+    "backup_threshold": 50000.0,
+    "sov": [
+      {
+        "line_no": "001",
+        "description": "Concrete & Foundations",
+        "scheduled_value": 5967672.26,
+        "prior_certified": 2169393.59
+      },
+      {
+        "line_no": "002",
+        "description": "UPS & Battery Systems",
+        "scheduled_value": 4034842.66,
+        "prior_certified": 2420073.52
+      },
+      {
+        "line_no": "003",
+        "description": "Electrical \u2014 Switchgear",
+        "scheduled_value": 5833440.32,
+        "prior_certified": 3777984.49
+      },
+      {
+        "line_no": "004",
+        "description": "Security & Access Control",
+        "scheduled_value": 768923.42,
+        "prior_certified": 160255.84
+      },
+      {
+        "line_no": "005",
+        "description": "Commissioning",
+        "scheduled_value": 688565.92,
+        "prior_certified": 227416.76
+      },
+      {
+        "line_no": "006",
+        "description": "Fire Protection",
+        "scheduled_value": 1368995.16,
+        "prior_certified": 426036.76
+      },
+      {
+        "line_no": "007",
+        "description": "Plumbing & Piping",
+        "scheduled_value": 1323121.59,
+        "prior_certified": 345121.42
+      },
+      {
+        "line_no": "008",
+        "description": "Generators & Fuel Systems",
+        "scheduled_value": 3080824.32,
+        "prior_certified": 2147805.75
+      }
+    ]
+  },
+  {
+    "contract_id": "C-2026010",
+    "project_name": "Microgrid & Backup Power Program",
+    "contractor": "Stonebridge GC",
+    "owner": "Northstar Infrastructure Partners",
+    "gmp_sum": 24796731.73,
+    "retainage_pct": 10.0,
+    "backup_threshold": 50000.0,
+    "sov": [
+      {
+        "line_no": "001",
+        "description": "General Conditions",
+        "scheduled_value": 1769712.77,
+        "prior_certified": 1180967.24
+      },
+      {
+        "line_no": "002",
+        "description": "Commissioning",
+        "scheduled_value": 706281.35,
+        "prior_certified": 430450.28
+      },
+      {
+        "line_no": "003",
+        "description": "Plumbing & Piping",
+        "scheduled_value": 1591484.14,
+        "prior_certified": 712190.4
+      },
+      {
+        "line_no": "004",
+        "description": "Fire Protection",
+        "scheduled_value": 1618075.33,
+        "prior_certified": 641636.51
+      },
+      {
+        "line_no": "005",
+        "description": "Structural Steel",
+        "scheduled_value": 5286772.74,
+        "prior_certified": 2875321.68
+      },
+      {
+        "line_no": "006",
+        "description": "Electrical \u2014 Switchgear",
+        "scheduled_value": 13824405.4,
+        "prior_certified": 5133724.92
+      }
+    ]
+  },
+  {
+    "contract_id": "C-2026011",
+    "project_name": "Cooling Plant Retrofit \u2014 DC-West",
+    "contractor": "Meridian Build Group",
+    "owner": "Northstar Infrastructure Partners",
+    "gmp_sum": 37854711.95,
+    "retainage_pct": 10.0,
+    "backup_threshold": 50000.0,
+    "sov": [
+      {
+        "line_no": "001",
+        "description": "Electrical \u2014 Switchgear",
+        "scheduled_value": 7235338.94,
+        "prior_certified": 1571684.65
+      },
+      {
+        "line_no": "002",
+        "description": "Mechanical \u2014 Cooling Plant",
+        "scheduled_value": 11059108.57,
+        "prior_certified": 3416522.8
+      },
+      {
+        "line_no": "003",
+        "description": "General Conditions",
+        "scheduled_value": 1419549.47,
+        "prior_certified": 521920.63
+      },
+      {
+        "line_no": "004",
+        "description": "Commissioning",
+        "scheduled_value": 683890.56,
+        "prior_certified": 232156.52
+      },
+      {
+        "line_no": "005",
+        "description": "Generators & Fuel Systems",
+        "scheduled_value": 7592125.1,
+        "prior_certified": 2460529.53
+      },
+      {
+        "line_no": "006",
+        "description": "Concrete & Foundations",
+        "scheduled_value": 7657428.46,
+        "prior_certified": 1879330.87
+      },
+      {
+        "line_no": "007",
+        "description": "Plumbing & Piping",
+        "scheduled_value": 2207270.85,
+        "prior_certified": 600228.84
+      }
+    ]
+  },
+  {
+    "contract_id": "C-2026012",
+    "project_name": "Cooling Plant Retrofit \u2014 DC-West",
+    "contractor": "Bluepeak Mechanical",
+    "owner": "Northstar Infrastructure Partners",
+    "gmp_sum": 23694040.62,
+    "retainage_pct": 10.0,
+    "backup_threshold": 50000.0,
+    "sov": [
+      {
+        "line_no": "001",
+        "description": "Security & Access Control",
+        "scheduled_value": 633093.2,
+        "prior_certified": 240799.37
+      },
+      {
+        "line_no": "002",
+        "description": "Fire Protection",
+        "scheduled_value": 815408.12,
+        "prior_certified": 503849.32
+      },
+      {
+        "line_no": "003",
+        "description": "Structural Steel",
+        "scheduled_value": 5571899.86,
+        "prior_certified": 2863307.7
+      },
+      {
+        "line_no": "004",
+        "description": "Sitework & Utilities",
+        "scheduled_value": 4504905.84,
+        "prior_certified": 2434145.18
+      },
+      {
+        "line_no": "005",
+        "description": "General Conditions",
+        "scheduled_value": 1787153.18,
+        "prior_certified": 360392.24
+      },
+      {
+        "line_no": "006",
+        "description": "Mechanical \u2014 Cooling Plant",
+        "scheduled_value": 10381580.42,
+        "prior_certified": 5960404.64
+      }
+    ]
+  }
+]

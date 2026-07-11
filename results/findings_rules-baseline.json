@@ -1,0 +1,118 @@
+{
+  "agent_name": "rules-baseline",
+  "model": null,
+  "findings": [
+    {
+      "payapp_id": "PA-C-2026002-10",
+      "line_no": "001",
+      "error_type": "missing_backup",
+      "dollar_impact": 1585641.27,
+      "explanation": "Draw above backup threshold with no backup attached."
+    },
+    {
+      "payapp_id": "PA-C-2026002-10",
+      "line_no": "006",
+      "error_type": "retainage_error",
+      "dollar_impact": 74834.47,
+      "explanation": "Retainage not held at 10.0%."
+    },
+    {
+      "payapp_id": "PA-C-2026003-05",
+      "line_no": "006",
+      "error_type": "retainage_error",
+      "dollar_impact": 41095.08,
+      "explanation": "Retainage not held at 10.0%."
+    },
+    {
+      "payapp_id": "PA-C-2026003-05",
+      "line_no": "007",
+      "error_type": "overbilling",
+      "dollar_impact": 424954.94,
+      "explanation": "Total completed exceeds scheduled value."
+    },
+    {
+      "payapp_id": "PA-C-2026004-10",
+      "line_no": "002",
+      "error_type": "math_error",
+      "dollar_impact": 227748.01,
+      "explanation": "Total completed does not equal previous + this period."
+    },
+    {
+      "payapp_id": "PA-C-2026004-10",
+      "line_no": "003",
+      "error_type": "overbilling",
+      "dollar_impact": 758789.59,
+      "explanation": "Total completed exceeds scheduled value."
+    },
+    {
+      "payapp_id": "PA-C-2026005-14",
+      "line_no": "006",
+      "error_type": "retainage_error",
+      "dollar_impact": 238433.95,
+      "explanation": "Retainage not held at 10.0%."
+    },
+    {
+      "payapp_id": "PA-C-2026006-03",
+      "line_no": "003",
+      "error_type": "retainage_error",
+      "dollar_impact": 99130.39,
+      "explanation": "Retainage not held at 10.0%."
+    },
+    {
+      "payapp_id": "PA-C-2026006-03",
+      "line_no": "005",
+      "error_type": "math_error",
+      "dollar_impact": 104867.23,
+      "explanation": "Total completed does not equal previous + this period."
+    },
+    {
+      "payapp_id": "PA-C-2026007-06",
+      "line_no": "002",
+      "error_type": "math_error",
+      "dollar_impact": 19795.06,
+      "explanation": "Total completed does not equal previous + this period."
+    },
+    {
+      "payapp_id": "PA-C-2026009-12",
+      "line_no": "008",
+      "error_type": "missing_backup",
+      "dollar_impact": 163088.81,
+      "explanation": "Draw above backup threshold with no backup attached."
+    },
+    {
+      "payapp_id": "PA-C-2026010-13",
+      "line_no": "001",
+      "error_type": "math_error",
+      "dollar_impact": 14487.43,
+      "explanation": "Total completed does not equal previous + this period."
+    },
+    {
+      "payapp_id": "PA-C-2026010-13",
+      "line_no": "004",
+      "error_type": "overbilling",
+      "dollar_impact": 91883.42,
+      "explanation": "Total completed exceeds scheduled value."
+    },
+    {
+      "payapp_id": "PA-C-2026011-09",
+      "line_no": "002",
+      "error_type": "retainage_error",
+      "dollar_impact": 354655.37,
+      "explanation": "Retainage not held at 10.0%."
+    },
+    {
+      "payapp_id": "PA-C-2026011-09",
+      "line_no": "003",
+      "error_type": "missing_backup",
+      "dollar_impact": 128472.07,
+      "explanation": "Draw above backup threshold with no backup attached."
+    },
+    {
+      "payapp_id": "PA-C-2026012-04",
+      "line_no": "006",
+      "error_type": "math_error",
+      "dollar_impact": 128041.77,
+      "explanation": "Total completed does not equal previous + this period."
+    }
+  ]
+}

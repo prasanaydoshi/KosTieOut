@@ -1,0 +1,15 @@
+GMP CONTRACT SUMMARY — C-2026007
+Project:    Cooling Plant Retrofit — DC-West
+Owner:      Northstar Infrastructure Partners
+Contractor: Bluepeak Mechanical
+GMP Sum:    $23,201,111.06
+Retainage:  10.0% held on all work completed
+Backup:     draws over $50,000 in a period require lien waiver + vendor backup
+
+SCHEDULE OF VALUES (with certified-to-date through prior application):
+  001  Plumbing & Piping                scheduled $ 2,142,384.16   certified to date $ 1,374,583.47
+  002  General Conditions               scheduled $ 1,268,187.08   certified to date $   374,943.40
+  003  Generators & Fuel Systems        scheduled $ 3,295,392.26   certified to date $   820,132.96
+  004  Commissioning                    scheduled $ 1,052,175.93   certified to date $   225,095.03
+  005  Mechanical — Cooling Plant       scheduled $11,152,096.62   certified to date $ 2,583,767.03
+  006  UPS & Battery Systems            scheduled $ 4,290,875.01   certified to date $ 2,946,458.59

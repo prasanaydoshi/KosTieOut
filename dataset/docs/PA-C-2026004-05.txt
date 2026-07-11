@@ -1,0 +1,16 @@
+APPLICATION AND CERTIFICATE FOR PAYMENT — PA-C-2026004-05
+Contract:        C-2026004
+Application No.: 5
+Period Ending:   2026-03-28
+
+CONTINUATION SHEET:
+  001  Fire Protection                  sched $1,666,594.07  prev $1,026,343.23  this period $   99,893.63  total $1,126,236.86   67.6%  balance $  540,357.21  retainage $ 112,623.69  backup: attached
+  002  Generators & Fuel Systems        sched $5,152,598.88  prev $1,179,752.35  this period $1,585,059.36  total $2,764,811.71   53.7%  balance $2,387,787.17  retainage $ 276,481.17  backup: attached
+  003  Mechanical — Cooling Plant       sched $11,024,076.79  prev $7,424,437.06  this period $  789,239.64  total $8,213,676.70   74.5%  balance $2,810,400.09  retainage $ 821,367.67  backup: attached
+  004  General Conditions               sched $1,302,784.14  prev $  577,127.16  this period $   97,759.99  total $  674,887.15   51.8%  balance $  627,896.99  retainage $  67,488.71  backup: attached
+  005  Sitework & Utilities             sched $2,276,850.07  prev $1,321,258.56  this period $  253,918.28  total $1,575,176.84   69.2%  balance $  701,673.23  retainage $ 157,517.68  backup: attached
+  006  Concrete & Foundations           sched $7,595,006.58  prev $2,006,568.32  this period $1,911,091.80  total $3,917,660.12   51.6%  balance $3,677,346.46  retainage $ 391,766.01  backup: attached
+
+Total billed this period: $4,736,962.70
+Total retainage held:     $1,827,244.93
+Current payment due:      $4,263,266.45

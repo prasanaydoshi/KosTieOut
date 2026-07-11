@@ -1,0 +1,18 @@
+APPLICATION AND CERTIFICATE FOR PAYMENT — PA-C-2026001-09
+Contract:        C-2026001
+Application No.: 9
+Period Ending:   2026-04-28
+
+CONTINUATION SHEET:
+  001  Concrete & Foundations           sched $8,458,224.38  prev $1,959,104.12  this period $1,271,506.24  total $3,230,610.36   38.2%  balance $5,227,614.02  retainage $ 323,061.04  backup: attached
+  002  UPS & Battery Systems            sched $2,972,709.79  prev $1,216,094.18  this period $  170,597.05  total $1,386,691.23   46.6%  balance $1,586,018.56  retainage $ 138,669.12  backup: attached
+  003  General Conditions               sched $1,488,795.60  prev $  707,957.48  this period $  135,391.65  total $  843,349.13   56.6%  balance $  645,446.47  retainage $  84,334.91  backup: attached
+  004  Sitework & Utilities             sched $2,236,442.02  prev $1,079,590.61  this period $  435,497.34  total $1,515,087.95   67.7%  balance $  721,354.07  retainage $ 151,508.80  backup: attached
+  005  Plumbing & Piping                sched $2,415,919.52  prev $1,244,954.63  this period $  143,197.94  total $1,388,152.57   57.5%  balance $1,027,766.95  retainage $ 138,815.26  backup: attached
+  006  Commissioning                    sched $1,182,996.90  prev $  273,190.69  this period $  257,147.69  total $  530,338.38   44.8%  balance $  652,658.52  retainage $  53,033.84  backup: attached
+  007  Electrical — Switchgear          sched $9,855,414.23  prev $2,215,444.46  this period $2,334,510.32  total $4,549,954.78   46.2%  balance $5,305,459.45  retainage $ 454,995.48  backup: attached
+  008  Fire Protection                  sched $  943,190.01  prev $  451,158.39  this period $   97,894.13  total $  549,052.52   58.2%  balance $  394,137.49  retainage $  54,905.25  backup: attached
+
+Total billed this period: $4,845,742.36
+Total retainage held:     $1,399,323.70
+Current payment due:      $4,361,168.12

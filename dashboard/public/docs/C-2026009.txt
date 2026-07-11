@@ -1,0 +1,17 @@
+GMP CONTRACT SUMMARY — C-2026009
+Project:    Launch Complex Utilities Upgrade
+Owner:      Northstar Infrastructure Partners
+Contractor: Cascade Heavy Civil
+GMP Sum:    $23,066,385.65
+Retainage:  10.0% held on all work completed
+Backup:     draws over $50,000 in a period require lien waiver + vendor backup
+
+SCHEDULE OF VALUES (with certified-to-date through prior application):
+  001  Concrete & Foundations           scheduled $ 5,967,672.26   certified to date $ 2,169,393.59
+  002  UPS & Battery Systems            scheduled $ 4,034,842.66   certified to date $ 2,420,073.52
+  003  Electrical — Switchgear          scheduled $ 5,833,440.32   certified to date $ 3,777,984.49
+  004  Security & Access Control        scheduled $   768,923.42   certified to date $   160,255.84
+  005  Commissioning                    scheduled $   688,565.92   certified to date $   227,416.76
+  006  Fire Protection                  scheduled $ 1,368,995.16   certified to date $   426,036.76
+  007  Plumbing & Piping                scheduled $ 1,323,121.59   certified to date $   345,121.42
+  008  Generators & Fuel Systems        scheduled $ 3,080,824.32   certified to date $ 2,147,805.75

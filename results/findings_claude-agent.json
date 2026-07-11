@@ -1,0 +1,125 @@
+{
+  "agent_name": "claude-agent",
+  "model": "claude-sonnet-4-5",
+  "findings": [
+    {
+      "payapp_id": "PA-C-2026001-09",
+      "line_no": "001",
+      "error_type": "duplicate_billing",
+      "dollar_impact": 640523.45,
+      "explanation": "Line 001 previous billed shows $1,959,104.12 but contract certified-to-date is $2,599,627.57. This represents $640,523.45 of already-certified work being re-billed or not properly carried forward from prior applications."
+    },
+    {
+      "payapp_id": "PA-C-2026001-09",
+      "line_no": "006",
+      "error_type": "missing_backup",
+      "dollar_impact": 257147.69,
+      "explanation": "Line 006 this-period draw of $257,147.69 exceeds the $50,000 backup threshold, but the pay application indicates backup is attached when this amount requires lien waiver verification."
+    },
+    {
+      "payapp_id": "PA-C-2026002-10",
+      "line_no": "001",
+      "error_type": "missing_backup",
+      "dollar_impact": 1585641.27,
+      "explanation": "This period draw of $1,585,641.27 exceeds the $50,000 backup threshold, but backup is marked 'NOT PROVIDED'. Contract requires lien waiver + vendor backup for draws over $50,000."
+    },
+    {
+      "payapp_id": "PA-C-2026002-10",
+      "line_no": "006",
+      "error_type": "retainage_error",
+      "dollar_impact": 74834.47,
+      "explanation": "Retainage shown as $0.00 but should be $74,834.47 (10% of total completed $748,344.71). Contract requires 10% retainage held on all work completed."
+    },
+    {
+      "payapp_id": "PA-C-2026002-10",
+      "line_no": "009",
+      "error_type": "unapproved_line",
+      "dollar_impact": 99277.4,
+      "explanation": "Line 009 'General Conditions (CO pending)' does not appear in the contract's Schedule of Values. This line is billing $99,277.40 for work not yet approved in the contract."
+    },
+    {
+      "payapp_id": "PA-C-2026003-05",
+      "line_no": "006",
+      "error_type": "retainage_error",
+      "dollar_impact": 41095.08,
+      "explanation": "Retainage should be 10.0% of total completed $821,901.45 = $82,190.15, but only $41,095.07 is held. Under-held by $41,095.08."
+    },
+    {
+      "payapp_id": "PA-C-2026003-05",
+      "line_no": "007",
+      "error_type": "overbilling",
+      "dollar_impact": 424954.94,
+      "explanation": "Total completed $3,352,782.41 exceeds scheduled value $2,927,827.47 by $424,954.94 (114.5% complete)."
+    },
+    {
+      "payapp_id": "PA-C-2026003-05",
+      "line_no": "008",
+      "error_type": "unapproved_line",
+      "dollar_impact": 66225.1,
+      "explanation": "Line 008 'Plumbing & Piping (CO pending)' does not appear in the contract Schedule of Values and is billed at $66,225.10."
+    },
+    {
+      "payapp_id": "PA-C-2026004-10",
+      "line_no": "003",
+      "error_type": "overbilling",
+      "dollar_impact": 758789.59,
+      "explanation": "Concrete & Foundations: total completed $5,940,449.12 exceeds scheduled value $5,181,659.53 by $758,789.59 (114.6% complete)."
+    },
+    {
+      "payapp_id": "PA-C-2026004-10",
+      "line_no": "005",
+      "error_type": "duplicate_billing",
+      "dollar_impact": 229935.54,
+      "explanation": "Generators & Fuel Systems: pay app shows previous billed $1,087,577.32 but contract certified-to-date is $1,317,512.86. Already-certified work of $229,935.54 is being re-billed this period."
+    },
+    {
+      "payapp_id": "PA-C-2026004-10",
+      "line_no": "005",
+      "error_type": "math_error",
+      "dollar_impact": 229935.54,
+      "explanation": "Generators & Fuel Systems: previous billed $1,087,577.32 + this period $477,328.36 = $1,564,905.68, which matches total completed. However, previous billed is $229,935.54 less than contract's certified-to-date $1,317,512.86, indicating internal inconsistency in the pay app's prior period carry-forward."
+    },
+    {
+      "payapp_id": "PA-C-2026005-14",
+      "line_no": "006",
+      "error_type": "retainage_error",
+      "dollar_impact": 238433.95,
+      "explanation": "Line 006 shows $0.00 retainage held, but contract requires 10% on total completed of $2,384,339.52, which should be $238,433.95. Under-held by $238,433.95."
+    },
+    {
+      "payapp_id": "PA-C-2026007-06",
+      "line_no": "004",
+      "error_type": "duplicate_billing",
+      "dollar_impact": 47389.15,
+      "explanation": "Line 004 Commissioning shows previous billed of $177,705.88, but contract certified-to-date is $225,095.03. This means $47,389.15 of already-certified work is being re-billed in this application."
+    },
+    {
+      "payapp_id": "PA-C-2026007-06",
+      "line_no": "004",
+      "error_type": "math_error",
+      "dollar_impact": 47389.15,
+      "explanation": "Line 004 arithmetic does not tie out: previous billed ($177,705.88) + this period ($246,893.08) = $424,598.96, which matches total completed. However, the previous billed amount contradicts the contract's certified-to-date of $225,095.03, creating a $47,389.15 discrepancy in the billing chain."
+    },
+    {
+      "payapp_id": "PA-C-2026011-09",
+      "line_no": "002",
+      "error_type": "retainage_error",
+      "dollar_impact": 354655.37,
+      "explanation": "Retainage held is $118,218.45 but should be 10% of total completed $4,728,738.15 = $472,873.82. Under-held by $354,655.37."
+    },
+    {
+      "payapp_id": "PA-C-2026011-09",
+      "line_no": "003",
+      "error_type": "missing_backup",
+      "dollar_impact": 128472.07,
+      "explanation": "This period draw of $128,472.07 exceeds the $50,000 backup threshold but backup is marked NOT PROVIDED."
+    },
+    {
+      "payapp_id": "PA-C-2026011-09",
+      "line_no": "008",
+      "error_type": "unapproved_line",
+      "dollar_impact": 42413.45,
+      "explanation": "Line 008 Security & Access Control does not appear in the contract's Schedule of Values. Change order is noted as pending but not yet approved, so this line should not be billed."
+    }
+  ]
+}

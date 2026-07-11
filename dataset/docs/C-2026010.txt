@@ -1,0 +1,15 @@
+GMP CONTRACT SUMMARY — C-2026010
+Project:    Microgrid & Backup Power Program
+Owner:      Northstar Infrastructure Partners
+Contractor: Stonebridge GC
+GMP Sum:    $24,796,731.73
+Retainage:  10.0% held on all work completed
+Backup:     draws over $50,000 in a period require lien waiver + vendor backup
+
+SCHEDULE OF VALUES (with certified-to-date through prior application):
+  001  General Conditions               scheduled $ 1,769,712.77   certified to date $ 1,180,967.24
+  002  Commissioning                    scheduled $   706,281.35   certified to date $   430,450.28
+  003  Plumbing & Piping                scheduled $ 1,591,484.14   certified to date $   712,190.40
+  004  Fire Protection                  scheduled $ 1,618,075.33   certified to date $   641,636.51
+  005  Structural Steel                 scheduled $ 5,286,772.74   certified to date $ 2,875,321.68
+  006  Electrical — Switchgear          scheduled $13,824,405.40   certified to date $ 5,133,724.92

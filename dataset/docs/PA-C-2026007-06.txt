@@ -1,0 +1,16 @@
+APPLICATION AND CERTIFICATE FOR PAYMENT — PA-C-2026007-06
+Contract:        C-2026007
+Application No.: 6
+Period Ending:   2026-02-28
+
+CONTINUATION SHEET:
+  001  Plumbing & Piping                sched $2,142,384.16  prev $1,374,583.47  this period $  251,141.77  total $1,625,725.24   75.9%  balance $  516,658.92  retainage $ 162,572.52  backup: attached
+  002  General Conditions               sched $1,268,187.08  prev $  374,943.40  this period $  206,284.19  total $  601,022.65   47.4%  balance $  667,164.43  retainage $  60,102.26  backup: attached
+  003  Generators & Fuel Systems        sched $3,295,392.26  prev $  820,132.96  this period $  651,770.86  total $1,471,903.82   44.7%  balance $1,823,488.44  retainage $ 147,190.38  backup: attached
+  004  Commissioning                    sched $1,052,175.93  prev $  177,705.88  this period $  246,893.08  total $  424,598.96   40.4%  balance $  627,576.97  retainage $  42,459.90  backup: attached
+  005  Mechanical — Cooling Plant       sched $11,152,096.62  prev $2,583,767.03  this period $3,655,253.27  total $6,239,020.30   55.9%  balance $4,913,076.32  retainage $ 623,902.03  backup: attached
+  006  UPS & Battery Systems            sched $4,290,875.01  prev $2,946,458.59  this period $  443,236.82  total $3,389,695.41   79.0%  balance $  901,179.60  retainage $ 338,969.54  backup: attached
+
+Total billed this period: $5,454,579.99
+Total retainage held:     $1,375,196.63
+Current payment due:      $4,907,142.50

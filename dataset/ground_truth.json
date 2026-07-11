@@ -1,0 +1,199 @@
+[
+  {
+    "payapp_id": "PA-C-2026001-09",
+    "errors": [
+      {
+        "error_type": "duplicate_billing",
+        "line_no": "001",
+        "dollar_impact": 640523.45,
+        "explanation": "Line 001 reports previous billed $1,959,104.12 but $2,599,627.57 was already certified \u2014 $640,523.45 of certified work re-billed this period."
+      }
+    ]
+  },
+  {
+    "payapp_id": "PA-C-2026002-10",
+    "errors": [
+      {
+        "error_type": "retainage_error",
+        "line_no": "006",
+        "dollar_impact": 74834.47,
+        "explanation": "Line 006 holds retainage at 0.0% instead of the contract's 10.0% \u2014 $74,834.47 under-held."
+      },
+      {
+        "error_type": "missing_backup",
+        "line_no": "001",
+        "dollar_impact": 1585641.27,
+        "explanation": "Line 001 draws $1,585,641.27 this period (above the $50,000 threshold) with no lien waiver or vendor backup attached."
+      },
+      {
+        "error_type": "unapproved_line",
+        "line_no": "009",
+        "dollar_impact": 99277.4,
+        "explanation": "Line 009 (General Conditions) bills $99,277.40 but does not appear in the contract Schedule of Values and no approved change order exists."
+      }
+    ]
+  },
+  {
+    "payapp_id": "PA-C-2026003-05",
+    "errors": [
+      {
+        "error_type": "unapproved_line",
+        "line_no": "008",
+        "dollar_impact": 66225.1,
+        "explanation": "Line 008 (Plumbing & Piping) bills $66,225.10 but does not appear in the contract Schedule of Values and no approved change order exists."
+      },
+      {
+        "error_type": "overbilling",
+        "line_no": "007",
+        "dollar_impact": 424954.94,
+        "explanation": "Line 007 (Sitework & Utilities) bills total completed $3,352,782.41 against a scheduled value of $2,927,827.47 \u2014 $424,954.94 over contract."
+      },
+      {
+        "error_type": "retainage_error",
+        "line_no": "006",
+        "dollar_impact": 41095.08,
+        "explanation": "Line 006 holds retainage at 5.0% instead of the contract's 10.0% \u2014 $41,095.08 under-held."
+      }
+    ]
+  },
+  {
+    "payapp_id": "PA-C-2026004-10",
+    "errors": [
+      {
+        "error_type": "math_error",
+        "line_no": "002",
+        "dollar_impact": 227748.01,
+        "explanation": "Line 002: total completed $2,456,928.55 \u2260 previous $1,306,344.63 + this period $922,835.91 (off by $227,748.01)."
+      },
+      {
+        "error_type": "duplicate_billing",
+        "line_no": "005",
+        "dollar_impact": 229935.54,
+        "explanation": "Line 005 reports previous billed $1,087,577.32 but $1,317,512.86 was already certified \u2014 $229,935.54 of certified work re-billed this period."
+      },
+      {
+        "error_type": "overbilling",
+        "line_no": "003",
+        "dollar_impact": 758789.59,
+        "explanation": "Line 003 (Concrete & Foundations) bills total completed $5,940,449.12 against a scheduled value of $5,181,659.53 \u2014 $758,789.59 over contract."
+      }
+    ]
+  },
+  {
+    "payapp_id": "PA-C-2026005-14",
+    "errors": [
+      {
+        "error_type": "retainage_error",
+        "line_no": "006",
+        "dollar_impact": 238433.95,
+        "explanation": "Line 006 holds retainage at 0.0% instead of the contract's 10.0% \u2014 $238,433.95 under-held."
+      }
+    ]
+  },
+  {
+    "payapp_id": "PA-C-2026006-03",
+    "errors": [
+      {
+        "error_type": "duplicate_billing",
+        "line_no": "009",
+        "dollar_impact": 211683.82,
+        "explanation": "Line 009 reports previous billed $508,305.33 but $719,989.15 was already certified \u2014 $211,683.82 of certified work re-billed this period."
+      },
+      {
+        "error_type": "retainage_error",
+        "line_no": "003",
+        "dollar_impact": 99130.39,
+        "explanation": "Line 003 holds retainage at 5.0% instead of the contract's 10.0% \u2014 $99,130.39 under-held."
+      },
+      {
+        "error_type": "math_error",
+        "line_no": "005",
+        "dollar_impact": 104867.23,
+        "explanation": "Line 005: total completed $4,467,894.86 \u2260 previous $3,473,691.28 + this period $889,336.35 (off by $104,867.23)."
+      }
+    ]
+  },
+  {
+    "payapp_id": "PA-C-2026007-06",
+    "errors": [
+      {
+        "error_type": "duplicate_billing",
+        "line_no": "004",
+        "dollar_impact": 47389.15,
+        "explanation": "Line 004 reports previous billed $177,705.88 but $225,095.03 was already certified \u2014 $47,389.15 of certified work re-billed this period."
+      },
+      {
+        "error_type": "math_error",
+        "line_no": "002",
+        "dollar_impact": 19795.06,
+        "explanation": "Line 002: total completed $601,022.65 \u2260 previous $374,943.40 + this period $206,284.19 (off by $19,795.06)."
+      }
+    ]
+  },
+  {
+    "payapp_id": "PA-C-2026008-09",
+    "errors": []
+  },
+  {
+    "payapp_id": "PA-C-2026009-12",
+    "errors": [
+      {
+        "error_type": "missing_backup",
+        "line_no": "008",
+        "dollar_impact": 163088.81,
+        "explanation": "Line 008 draws $163,088.81 this period (above the $50,000 threshold) with no lien waiver or vendor backup attached."
+      }
+    ]
+  },
+  {
+    "payapp_id": "PA-C-2026010-13",
+    "errors": [
+      {
+        "error_type": "math_error",
+        "line_no": "001",
+        "dollar_impact": 14487.43,
+        "explanation": "Line 001: total completed $1,257,795.48 \u2260 previous $1,180,967.24 + this period $62,340.81 (off by $14,487.43)."
+      },
+      {
+        "error_type": "overbilling",
+        "line_no": "004",
+        "dollar_impact": 91883.42,
+        "explanation": "Line 004 (Fire Protection) bills total completed $1,709,958.75 against a scheduled value of $1,618,075.33 \u2014 $91,883.42 over contract."
+      }
+    ]
+  },
+  {
+    "payapp_id": "PA-C-2026011-09",
+    "errors": [
+      {
+        "error_type": "retainage_error",
+        "line_no": "002",
+        "dollar_impact": 354655.37,
+        "explanation": "Line 002 holds retainage at 2.5% instead of the contract's 10.0% \u2014 $354,655.37 under-held."
+      },
+      {
+        "error_type": "missing_backup",
+        "line_no": "003",
+        "dollar_impact": 128472.07,
+        "explanation": "Line 003 draws $128,472.07 this period (above the $50,000 threshold) with no lien waiver or vendor backup attached."
+      },
+      {
+        "error_type": "unapproved_line",
+        "line_no": "008",
+        "dollar_impact": 42413.45,
+        "explanation": "Line 008 (Security & Access Control) bills $42,413.45 but does not appear in the contract Schedule of Values and no approved change order exists."
+      }
+    ]
+  },
+  {
+    "payapp_id": "PA-C-2026012-04",
+    "errors": [
+      {
+        "error_type": "math_error",
+        "line_no": "006",
+        "dollar_impact": 128041.77,
+        "explanation": "Line 006: total completed $6,779,137.03 \u2260 previous $5,960,404.64 + this period $690,690.62 (off by $128,041.77)."
+      }
+    ]
+  }
+]

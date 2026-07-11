@@ -1,0 +1,16 @@
+APPLICATION AND CERTIFICATE FOR PAYMENT — PA-C-2026012-04
+Contract:        C-2026012
+Application No.: 4
+Period Ending:   2026-06-28
+
+CONTINUATION SHEET:
+  001  Security & Access Control        sched $  633,093.20  prev $  240,799.37  this period $  123,070.34  total $  363,869.71   57.5%  balance $  269,223.49  retainage $  36,386.97  backup: attached
+  002  Fire Protection                  sched $  815,408.12  prev $  503,849.32  this period $   23,809.37  total $  527,658.69   64.7%  balance $  287,749.43  retainage $  52,765.87  backup: attached
+  003  Structural Steel                 sched $5,571,899.86  prev $2,863,307.70  this period $  933,693.24  total $3,797,000.94   68.1%  balance $1,774,898.92  retainage $ 379,700.09  backup: attached
+  004  Sitework & Utilities             sched $4,504,905.84  prev $2,434,145.18  this period $  312,431.01  total $2,746,576.19   61.0%  balance $1,758,329.65  retainage $ 274,657.62  backup: attached
+  005  General Conditions               sched $1,787,153.18  prev $  360,392.24  this period $  113,826.99  total $  474,219.23   26.5%  balance $1,312,933.95  retainage $  47,421.92  backup: attached
+  006  Mechanical — Cooling Plant       sched $10,381,580.42  prev $5,960,404.64  this period $  690,690.62  total $6,779,137.03   65.3%  balance $3,602,443.39  retainage $ 677,913.70  backup: attached
+
+Total billed this period: $2,197,521.57
+Total retainage held:     $1,468,846.17
+Current payment due:      $1,964,965.24

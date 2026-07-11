@@ -1,0 +1,19 @@
+APPLICATION AND CERTIFICATE FOR PAYMENT — PA-C-2026007-07
+Contract:        C-2026007
+Application No.: 7
+Period Ending:   2026-06-28
+
+CONTINUATION SHEET:
+  001  Sitework & Utilities             sched $5,738,825.03  prev $1,733,868.91  this period $  452,955.46  total $2,186,824.37   38.1%  balance $3,552,000.66  retainage $ 218,682.44  backup: attached
+  002  Fire Protection                  sched $1,487,810.98  prev $  475,121.99  this period $  388,364.18  total $  863,486.17   58.0%  balance $  624,324.81  retainage $  86,348.62  backup: NOT PROVIDED
+  003  Structural Steel                 sched $4,676,822.16  prev $2,506,052.29  this period $  719,427.80  total $3,225,480.09   69.0%  balance $1,451,342.07  retainage $ 322,548.01  backup: attached
+  004  General Conditions               sched $1,559,996.50  prev $  558,616.96  this period $  295,077.62  total $  853,694.58   54.7%  balance $  706,301.92  retainage $  85,369.46  backup: attached
+  005  Commissioning                    sched $1,351,864.49  prev $  319,407.13  this period $  459,333.29  total $  778,740.42   57.6%  balance $  573,124.07  retainage $  77,874.04  backup: attached
+  006  Security & Access Control        sched $  958,285.52  prev $  670,059.32  this period $   89,808.55  total $  759,867.87   79.3%  balance $  198,417.65  retainage $  75,986.79  backup: attached
+  007  Generators & Fuel Systems        sched $9,972,675.13  prev $2,359,837.71  this period $  404,464.29  total $2,764,302.00   27.7%  balance $7,208,373.13  retainage $ 276,430.20  backup: attached
+  008  Electrical — Switchgear          sched $6,131,543.12  prev $2,039,352.51  this period $1,542,107.88  total $3,581,460.39   58.4%  balance $2,550,082.73  retainage $ 358,146.04  backup: attached
+  009  Concrete & Foundations           sched $8,599,556.27  prev $5,507,431.77  this period $  524,892.77  total $6,032,324.54   70.1%  balance $2,567,231.73  retainage $ 603,232.45  backup: attached
+
+Total billed this period: $4,876,431.84
+Total retainage held:     $2,104,618.05
+Current payment due:      $4,388,788.65

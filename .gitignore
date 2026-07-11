@@ -1,0 +1,9 @@
+LOOM_SCRIPT.md
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+node_modules/
+dashboard/dist/
+.env
+vite.config.ts.timestamp-*

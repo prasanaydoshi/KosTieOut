@@ -1,0 +1,16 @@
+APPLICATION AND CERTIFICATE FOR PAYMENT — PA-C-2026004-10
+Contract:        C-2026004
+Application No.: 10
+Period Ending:   2026-01-28
+
+CONTINUATION SHEET:
+  001  Structural Steel                 sched $2,789,165.82  prev $  558,158.49  this period $  997,798.15  total $1,555,956.64   55.8%  balance $1,233,209.18  retainage $ 155,595.66  backup: attached
+  002  Mechanical — Cooling Plant       sched $5,210,119.46  prev $1,306,344.63  this period $  922,835.91  total $2,456,928.55   47.2%  balance $2,753,190.91  retainage $ 245,692.86  backup: attached
+  003  Concrete & Foundations           sched $5,181,659.53  prev $1,102,400.36  this period $4,838,048.76  total $5,940,449.12  114.6%  balance $ -758,789.59  retainage $ 594,044.91  backup: attached
+  004  Sitework & Utilities             sched $5,497,329.51  prev $2,787,335.69  this period $  228,598.45  total $3,015,934.14   54.9%  balance $2,481,395.37  retainage $ 301,593.41  backup: attached
+  005  Generators & Fuel Systems        sched $4,039,853.40  prev $1,087,577.32  this period $  477,328.36  total $1,564,905.68   38.7%  balance $2,474,947.72  retainage $ 156,490.57  backup: attached
+  006  Electrical — Switchgear          sched $7,473,895.46  prev $2,855,638.83  this period $  863,864.92  total $3,719,503.75   49.8%  balance $3,754,391.71  retainage $ 371,950.38  backup: attached
+
+Total billed this period: $8,328,474.55
+Total retainage held:     $1,825,367.79
+Current payment due:      $7,472,852.29

@@ -1,0 +1,17 @@
+GMP CONTRACT SUMMARY — C-2026002
+Project:    Gigafactory Fit-Out — Hall C
+Owner:      Northstar Infrastructure Partners
+Contractor: Bluepeak Mechanical
+GMP Sum:    $33,633,845.59
+Retainage:  10.0% held on all work completed
+Backup:     draws over $50,000 in a period require lien waiver + vendor backup
+
+SCHEDULE OF VALUES (with certified-to-date through prior application):
+  001  Electrical — Switchgear          scheduled $ 8,951,163.60   certified to date $ 3,327,486.27
+  002  Structural Steel                 scheduled $ 4,968,588.05   certified to date $ 2,506,550.86
+  003  Concrete & Foundations           scheduled $ 3,439,205.20   certified to date $ 1,568,162.07
+  004  Security & Access Control        scheduled $   664,962.10   certified to date $   246,719.49
+  005  Sitework & Utilities             scheduled $ 5,733,080.85   certified to date $ 2,355,431.55
+  006  Commissioning                    scheduled $ 1,562,019.08   certified to date $   373,026.15
+  007  Fire Protection                  scheduled $ 1,313,883.33   certified to date $   781,165.50
+  008  UPS & Battery Systems            scheduled $ 7,000,943.38   certified to date $ 2,590,777.38

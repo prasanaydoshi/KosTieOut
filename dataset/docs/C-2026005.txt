@@ -1,0 +1,17 @@
+GMP CONTRACT SUMMARY — C-2026005
+Project:    Gigafactory Fit-Out — Hall C
+Owner:      Northstar Infrastructure Partners
+Contractor: Vector Power Systems
+GMP Sum:    $34,357,669.35
+Retainage:  10.0% held on all work completed
+Backup:     draws over $50,000 in a period require lien waiver + vendor backup
+
+SCHEDULE OF VALUES (with certified-to-date through prior application):
+  001  Plumbing & Piping                scheduled $ 1,427,463.99   certified to date $   444,684.78
+  002  Generators & Fuel Systems        scheduled $ 8,680,578.73   certified to date $ 6,010,979.81
+  003  Concrete & Foundations           scheduled $ 8,115,772.79   certified to date $ 4,894,129.88
+  004  Security & Access Control        scheduled $ 1,318,332.94   certified to date $   751,366.08
+  005  Structural Steel                 scheduled $ 3,747,067.20   certified to date $ 1,719,226.98
+  006  Electrical — Switchgear          scheduled $ 7,555,625.43   certified to date $ 1,620,606.67
+  007  UPS & Battery Systems            scheduled $ 2,653,653.91   certified to date $   901,470.83
+  008  Commissioning                    scheduled $   859,174.36   certified to date $   469,333.42

@@ -1,0 +1,15 @@
+GMP CONTRACT SUMMARY — C-2026004
+Project:    Hyperscale Campus — Building 2
+Owner:      Northstar Infrastructure Partners
+Contractor: Meridian Build Group
+GMP Sum:    $30,192,023.18
+Retainage:  10.0% held on all work completed
+Backup:     draws over $50,000 in a period require lien waiver + vendor backup
+
+SCHEDULE OF VALUES (with certified-to-date through prior application):
+  001  Structural Steel                 scheduled $ 2,789,165.82   certified to date $   558,158.49
+  002  Mechanical — Cooling Plant       scheduled $ 5,210,119.46   certified to date $ 1,306,344.63
+  003  Concrete & Foundations           scheduled $ 5,181,659.53   certified to date $ 1,102,400.36
+  004  Sitework & Utilities             scheduled $ 5,497,329.51   certified to date $ 2,787,335.69
+  005  Generators & Fuel Systems        scheduled $ 4,039,853.40   certified to date $ 1,317,512.86
+  006  Electrical — Switchgear          scheduled $ 7,473,895.46   certified to date $ 2,855,638.83

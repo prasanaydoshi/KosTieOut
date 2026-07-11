@@ -1,0 +1,18 @@
+GMP CONTRACT SUMMARY — C-2026006
+Project:    Substation Expansion Phase III
+Owner:      Northstar Infrastructure Partners
+Contractor: Ironline Constructors
+GMP Sum:    $36,096,490.53
+Retainage:  10.0% held on all work completed
+Backup:     draws over $50,000 in a period require lien waiver + vendor backup
+
+SCHEDULE OF VALUES (with certified-to-date through prior application):
+  001  Security & Access Control        scheduled $   670,003.66   certified to date $   176,558.82
+  002  Generators & Fuel Systems        scheduled $ 4,058,054.90   certified to date $ 2,647,580.72
+  003  Sitework & Utilities             scheduled $ 5,226,007.93   certified to date $ 1,427,155.63
+  004  UPS & Battery Systems            scheduled $ 7,045,807.63   certified to date $ 4,862,685.07
+  005  Mechanical — Cooling Plant       scheduled $ 9,258,146.34   certified to date $ 3,473,691.28
+  006  Structural Steel                 scheduled $ 5,517,630.24   certified to date $ 1,464,886.28
+  007  Commissioning                    scheduled $   614,242.94   certified to date $   421,029.81
+  008  General Conditions               scheduled $ 1,979,609.60   certified to date $   917,134.37
+  009  Fire Protection                  scheduled $ 1,726,987.29   certified to date $   719,989.15
